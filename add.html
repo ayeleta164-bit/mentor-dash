@@ -1,0 +1,24 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>לוח המדדים למנכ״ל</title>
+<meta property="og:title" content="לוח המדדים למנכ״ל">
+<meta property="og:description" content="מכירות · מנויים · סניפים · צוות">
+<meta property="og:image" content="https://ayeleta164-bit.github.io/mentor-dash/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ayeleta164-bit.github.io/mentor-dash/"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="https://ayeleta164-bit.github.io/mentor-dash/icon-180.png">
+<link rel="icon" type="image/png" href="https://ayeleta164-bit.github.io/mentor-dash/icon-512.png">
+<meta name="apple-mobile-web-app-title" content="Mentor">
+<style>body{font-family:-apple-system,sans-serif;text-align:center;padding-top:20vh;color:#374151}a{color:#4a6e94}</style>
+</head><body>
+<div id="add" style="display:none"><img src="icon-180.png" width="90" style="border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,.15)"><p>להוספה למסך הבית:<br>לחצו על כפתור השיתוף ← "הוסף למסך הבית"</p></div><p id="msg">פותח את הדאש…</p><p><a id="go" href="https://script.google.com/macros/s/AKfycbyf1G13yPFl96BTxvaw_sLywfiREXnx7yBNrFVW-2vpMz7juxasGdKThWpRHEtdw0aU/exec">לחצו כאן אם לא נפתח</a></p>
+<script>
+var exec="https://script.google.com/macros/s/AKfycbyf1G13yPFl96BTxvaw_sLywfiREXnx7yBNrFVW-2vpMz7juxasGdKThWpRHEtdw0aU/exec";
+var dev=null;try{dev=localStorage.getItem('mentor_dev');if(!dev){dev='w'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);localStorage.setItem('mentor_dev',dev);}}catch(e){}
+var url=exec+(dev?'?d='+encodeURIComponent(dev):'');document.getElementById('go').href=url;
+var standalone=window.navigator.standalone===true;
+var addMode=!standalone;
+if(addMode){document.getElementById('add').style.display='block';document.getElementById('msg').textContent='';document.getElementById('go').textContent='כניסה לדאש';}
+else if(!standalone){location.replace(url);}else{location.href=url;}
+</script></body></html>
