@@ -19,6 +19,6 @@ var dev=null;try{dev=localStorage.getItem('mentor_dev');if(!dev){dev='w'+Date.no
 var url=exec+(dev?'?d='+encodeURIComponent(dev):'');document.getElementById('go').href=url;
 var standalone=window.navigator.standalone===true;
 var addMode=!standalone;
-if(addMode){document.getElementById('add').style.display='block';document.getElementById('msg').textContent='';document.getElementById('go').textContent='כניסה לדאש';}
+if(addMode){document.getElementById('add').style.display='block';document.getElementById('msg').textContent='';document.getElementById('go').style.display='none';}
 else if(!standalone){location.replace(url);}else{location.href=url;}
 </script></body></html>
